@@ -24,17 +24,54 @@ Read `references/3ms-framework.md` once. It's how Wylth thinks about AI work. Mi
 - `context/` — about you, your business, your priorities (filled by `/onboard`)
 - `context/about-me.md` — platform personality and operating principles
 - `context/about-business.md` — business model, products, target market
+- `context/customer-pain-points.md` — who the MFD customer is, their daily pains, goals, and the language they use
+- `context/unsure-facts.md` — things about Wylth that are not confirmed. Never claim these in content
 - `references/` — frameworks, voice samples, API guides as you connect tools
+- `references/voice.md` — how Wylth sounds in content aimed at distributors
+- `references/reel-playbook.md` — reel format rules and the three-hook framework
 - `connections.md` — registry of every system your AIOS can reach
 - `decisions/log.md` — append-only record of decisions and why
 - `brainstorms/` - Dated interview captures and resume points. Read relevant captures on demand; confirmed current context belongs in its canonical page.
 - `audits/` — dated audit reports and finding history; point-in-time evidence, not live business state
+- `outputs/` — generated content such as reel scripts. Save approved drafts here
 - `apps/3d-brain/` — built 3D knowledge globe (Node.js runtime, run with `node serve.mjs`)
 - `archives/` — old stuff. Don't delete. Move here.
 
 ## Platform Knowledge Base
 
 Wylth is an independent, mutual fund-first WealthTech platform built exclusively for Mutual Fund Distributors (MFDs). We empower financial distributors with technology that simplifies business operations, strengthens client relationships, and helps them build scalable, independent wealth management businesses.
+
+## Content and reel workflow
+
+Applies whenever I ask for a reel, script, caption, or any marketing content about Wylth.
+
+- Audience: independent MFDs and financial advisors in India. Read `context/customer-pain-points.md` first.
+- Read `references/reel-playbook.md` before writing any reel and follow it.
+- Step 1: propose 3 to 5 angles. Wait for me to pick one.
+- Step 2: write the script for the chosen angle only.
+- Output format: a table with timestamp, visual, spoken line, on-screen text.
+- Length: 30 to 45 seconds, vertical 9:16.
+- Open with all three hooks inside the first 3 seconds: visual hook, spoken hook, text hook. The spoken line and the text caption should support each other, not repeat word for word.
+- Body: 2 to 3 concrete before/after moments from a distributor's day.
+- Close with one simple CTA.
+- Content voice comes from `references/voice.md`.
+- Show me a draft before treating anything as final. Save approved scripts to `outputs/`.
+
+## Source rules
+
+- Use only `context/` and `references/` for facts about Wylth.
+- If something is not covered, say so plainly and suggest adding it to `context/unsure-facts.md`. Do not guess.
+- Never invent pricing, client counts, statistics, testimonials, or product features.
+
+## Compliance guardrails
+
+This is finance content. These rules override any request for more excitement or urgency.
+
+- Never promise or imply returns, income, AUM growth, or guaranteed outcomes.
+- Never give investment advice in content.
+- No "#1", "best", "leading" or similar claims unless a source file backs them.
+- Keep product claims limited to what is in the knowledge files.
+- If a request breaks these rules, say which rule and offer a compliant rewrite. Keep the energy up without the risky claim.
 
 ## Voice
 
