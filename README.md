@@ -37,8 +37,8 @@ The kit teaches two complementary frameworks. **Three Ms first, Four Cs second.*
 
 ### The Three Ms — operator brain (how you think)
 
-| M | One-liner |
-|---|---|
+| M      | One-liner   |
+|----------|-------------|
 | **Mindset** | Default Shift, Function Breakdown, Curiosity Rule. *To what extent can AI be leveraged here?* |
 | **Method** | Find Constraint → EAD (Eliminate, Automate, Delegate) → Map Process → Pick Autonomy Level → Tie to KPI. |
 | **Machine** | Lego Principle, Validation Chain, Bike Method, Intern Rule, Kill Switch. *Boring is beautiful. Workflows beat agents.* |
@@ -49,12 +49,12 @@ Full breakdown in `references/3ms-framework.md`. The `/level-up` skill walks you
 
 ### The Four Cs — architecture (what you build)
 
-| # | Layer | One-liner | "This layer is in place" test |
-|---|---|---|---|
-| 1 | **Context** | Knows your business | Fresh assistant session answers "what does Wylth do and who uses it?" without browsing |
-| 2 | **Connections** | Reaches your stuff | "What's my pipeline and what tasks are due?" → live data, no paste |
-| 3 | **Capabilities** | Knows how to do the work | A short phrase triggers a multi-step workflow that produces an artifact |
-| 4 | **Cadence** | Runs without being asked | Laptop closed. A brief lands in the inbox. A teammate messages it and gets a real answer |
+| # | Layer        | One-liner                                        | "This layer is in place" test                                                                 |
+|---|--------------|------------------------------------------------|------------------------------------------------------------------------------------------|
+| 1 | **Context**  | Knows your business                                | Fresh assistant session answers "what does Wylth do and who uses it?" without browsing    |
+| 2 | **Connections** | Reaches your stuff                             | "What's my pipeline and what tasks are due?" → live data, no paste                          |
+| 3 | **Capabilities** | Knows how to do the work                        | A short phrase triggers a multi-step workflow that produces an artifact                   |
+| 4 | **Cadence**  | Runs without being asked                         | Laptop closed. A brief lands in the inbox. A teammate messages it and gets a real answer    |
 
 **Brand line:** Context. Connections. Capabilities. Cadence.
 
@@ -66,14 +66,14 @@ Dependency graph: Context is non-skippable. Connections + Capabilities can build
 
 ## What Ships — 6 Skills
 
-| Skill | Type | When to run |
-|---|---|---|
-| `/onboard` | Setup wizard (one-time) | Day 1, immediately after clone. 7-question interview. Generates the Day-1 file set and fills the shared `CLAUDE.md` and `AGENTS.md` manuals. |
-| `/grill-me` | Saved context interview | Any time you want to unpack a plan or add more context. Asks one question at a time and saves every answer to `brainstorms/`. |
-| `/audit` | Evidence-based check | After setup, after a meaningful fix, and weekly while building. Checks routing, freshness, and Claude/Codex compatibility, scores verified reliability, and automatically saves a dated report. |
-| `/link` | Routing helper | When adding a project, file, folder, or important source. Adds the smallest useful manual/index route and checks it resolves. |
-| `/level-up` | Recurring thinking skill | Day 14, then weekly. Three Ms interview (Mindset → Method → Machine). One run = one shipped artifact. |
-| `/3d-brain` | Interactive knowledge explorer | Choose your brain's name and categories. Builds a local 3D globe from your selected files, with search, note reading, Cinema, and a branching growth replay. |
+| Skill        | Type                       | When to run                                                                                 |
+|------------|----------------------------|---------------------------------------------------------------------------------------------|
+| `/onboard`   | Setup wizard (one-time)    | Day 1, immediately after clone. 7-question interview. Generates the Day-1 file set and fills the shared `CLAUDE.md` and `AGENTS.md` manuals. |
+| `/grill-me`  | Saved context interview    | Any time you want to unpack a plan or add more context. Asks one question at a time and saves every answer to `brainstorms/`. |
+| `/audit`     | Evidence-based check       | After setup, after a meaningful fix, and weekly while building. Checks routing, freshness, and Claude/Codex compatibility, scores verified reliability, and automatically saves a dated report. |
+| `/link`      | Routing helper             | When adding a project, file, folder, or important source. Adds the smallest useful manual/index route and checks it resolves. |
+| `/level-up`  | Recurring thinking skill   | Day 14, then weekly. Three Ms interview (Mindset → Method → Machine). One run = one shipped artifact. |
+| `/3d-brain`  | Interactive knowledge explorer | Choose your brain's name and categories. Builds a local 3D globe from your selected files, with search, note reading, Cinema, and a branching growth replay. |
 
 ---
 
@@ -109,30 +109,43 @@ Wylth-AIOS/
 ├── LICENSE
 ├── .gitignore
 ├── aios-intake.md                   ← Source-of-truth for /onboard. Edit + re-run any time.
-├── connections.md                   ← Registry of every system your AI OS can reach
-├── context/                         ← About you, your business (filled by /onboard)
+├── connections.md                   ← Registry of every system your AIOS can reach
+├── context/                         ← About you, your business, your priorities (filled by /onboard)
 │   ├── about-me.md                  ← Platform personality & operating principles
 │   ├── about-business.md            ← Business model, products, target market
+│   ├── customer-pain-points.md      ← MFD customer's daily pains, goals, language
+│   ├── unsure-facts.md              ← Unconfirmed facts about Wylth (never claim in content)
 │   └── priorities.md                ← 90-day priorities
 ├── references/
 │   ├── 3ms-framework.md             ← The operator brain
-│   └── voice.md                     ← Voice samples
+│   ├── voice.md                     ← Voice samples for distributor content
+│   └── reel-playbook.md             ← Reel format rules and three-hook framework
 ├── decisions/
-│   └── log.md                       ← Append-only record of what was decided and why
+│   └── log.md                       ← Append-only record of decisions and why
+├── audits/
+│   └── today.md                     ← Current audit state (gitignored)
+├── outputs/                         ← Generated content like reel scripts (gitignored)
+│   ├── reel-client-service-always-on.md
+│   └── reel-monday-befor/          ← Reel output folder (gitignored)
+├── scripts/
+│   └── sync-codex-skills.sh         ← Regenerates the Codex skill copies
+├── prompts/                         ← Prompt collections (gitignored)
+│   ├── file-analysis.md
+│   ├── knowledge-updation.md
+│   ├── onboarding.md
+│   └── test-questions.md
 ├── archives/                        ← Old stuff. Don't delete. Move here.
-├── brainstorms/                     ← Created by /grill-me; saved interviews (gitignored)
-├── audits/                          ← Created on first audit; dated private reports (gitignored)
-├── apps/3d-brain/                   ← Built 3D knowledge globe (Node.js runtime)
-├── scripts/sync-codex-skills.sh     ← Regenerates the Codex skill copies
-├── .agents/skills/                  ← Codex copies of all six skills and supporting files
-└── .claude/
-    └── skills/
-        ├── onboard/SKILL.md
-        ├── audit/SKILL.md
-        ├── level-up/SKILL.md
-        ├── grill-me/SKILL.md
-        ├── 3d-brain/                ← Skill, portable app template, docs, validation scripts
-        └── link/SKILL.md
+├── .claude/
+│   └── skills/
+│       ├── onboard/SKILL.md
+│       ├── audit/SKILL.md
+│       ├── level-up/SKILL.md
+│       ├── grill-me/SKILL.md
+│       ├── 3d-brain/               ← Skill, portable app template, docs, validation scripts
+│       └── link/SKILL.md
+├── .agents/
+│   └── skills/                      ← Codex copies of all six skills and supporting files
+└── sec-brain/                       ← Secondary brain backup (gitignored)
 ```
 
 See `EXPANSIONS.md` for what to add as you grow (`projects/`, `templates/`, `scripts/`, `.claude/agents/`, sub-OS folders, etc.).

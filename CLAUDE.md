@@ -26,16 +26,35 @@ Read `references/3ms-framework.md` once. It's how Wylth thinks about AI work. Mi
 - `context/about-business.md` — business model, products, target market
 - `context/customer-pain-points.md` — who the MFD customer is, their daily pains, goals, and the language they use
 - `context/unsure-facts.md` — things about Wylth that are not confirmed. Never claim these in content
+- `context/priorities.md` — 90-day priorities
 - `references/` — frameworks, voice samples, API guides as you connect tools
 - `references/voice.md` — how Wylth sounds in content aimed at distributors
 - `references/reel-playbook.md` — reel format rules and the three-hook framework
+- `references/3ms-framework.md` — The operator brain
 - `connections.md` — registry of every system your AIOS can reach
 - `decisions/log.md` — append-only record of decisions and why
-- `brainstorms/` - Dated interview captures and resume points. Read relevant captures on demand; confirmed current context belongs in its canonical page.
-- `audits/` — dated audit reports and finding history; point-in-time evidence, not live business state
-- `outputs/` — generated content such as reel scripts. Save approved drafts here
-- `apps/3d-brain/` — built 3D knowledge globe (Node.js runtime, run with `node serve.mjs`)
+- `brainstorms/` - Dated interview captures and resume points. Read relevant captures on demand; confirmed current context belongs in its canonical page. (gitignored)
+- `audits/` — dated audit reports and finding history (gitignored)
+- `audits/today.md` — current audit state
+- `outputs/` — generated content such as reel scripts (gitignored)
+  - `outputs/reel-client-service-always-on.md`
+  - `outputs/reel-monday-befor/` — Reel output folder (gitignored)
+- `scripts/sync-codex-skills.sh` — Regenerates the Codex skill copies
+- `prompts/` — (gitignored) Prompt collections
+  - `prompts/file-analysis.md`
+  - `prompts/knowledge-updation.md`
+  - `prompts/onboarding.md`
+  - `prompts/test-questions.md`
 - `archives/` — old stuff. Don't delete. Move here.
+- `.claude/skills/` — Claude-specific skills
+  - `onboard/SKILL.md`
+  - `audit/SKILL.md`
+  - `level-up/SKILL.md`
+  - `grill-me/SKILL.md`
+  - `3d-brain/` — Skill, portable app template, docs, validation scripts
+  - `link/SKILL.md`
+- `.agents/skills/` — Codex copies of all six skills and supporting files
+- `EXPANSIONS.md` — what to add as you grow
 
 ## Platform Knowledge Base
 
