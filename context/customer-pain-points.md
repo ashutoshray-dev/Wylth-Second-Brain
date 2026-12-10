@@ -1,4 +1,4 @@
-# Client Pain Points for Mutual Fund Distributors
+# Customer Pain Points for Mutual Fund Distributors
 
 ## Source
 Primarily from `context/about-business.md`

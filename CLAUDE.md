@@ -90,6 +90,7 @@ This is finance content. These rules override any request for more excitement or
 - Never give investment advice in content.
 - No "#1", "best", "leading" or similar claims unless a source file backs them.
 - Keep product claims limited to what is in the knowledge files.
+- - **Never invent statistics, results, or claims** to make a hook punchier. If a number would help, ask the user for the real one or leave a clear placeholder like `[X]`.
 - If a request breaks these rules, say which rule and offer a compliant rewrite. Keep the energy up without the risky claim.
 
 ## Voice
